@@ -77,7 +77,7 @@ export default function Expansao() {
           provincia: local.provincia,
         });
       },
-      () => alert("Não foi possível obter a localização.")
+      () => alert("Não foi possível obter a localização .")
     );
   };
 
